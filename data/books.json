@@ -127,7 +127,7 @@
     "spineImage": "assets/img/books/spines/53121662.jpg",
     "spineSource": "generated",
     "dewey": "277.3",
-    "deweyLabel": "Christianity — North America"
+    "deweyLabel": "Christianity \u2014 North America"
   },
   {
     "id": "222376640",
@@ -151,7 +151,7 @@
   {
     "id": "244382759",
     "title": "The Nerd Reich",
-    "author": "Gil Durán",
+    "author": "Gil Dur\u00e1n",
     "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1764053152l/244382759._SY475_.jpg",
     "url": "https://www.goodreads.com/book/show/244382759",
     "rating": 5,
@@ -219,7 +219,7 @@
     "spineImage": "assets/img/books/spines/31931.jpg",
     "spineSource": "generated",
     "dewey": "501.01",
-    "deweyLabel": "Philosophy of science — intro"
+    "deweyLabel": "Philosophy of science \u2014 intro"
   },
   {
     "id": "2447051",
@@ -328,7 +328,7 @@
     "spineImage": "assets/img/books/spines/54209.jpg",
     "spineSource": "generated",
     "dewey": "576.8",
-    "deweyLabel": "Evolution — essays"
+    "deweyLabel": "Evolution \u2014 essays"
   },
   {
     "id": "3357127",
@@ -364,7 +364,7 @@
     "spineImage": "assets/img/books/spines/22463.jpg",
     "spineSource": "generated",
     "dewey": "576.82",
-    "deweyLabel": "Evolution — Origin of Species"
+    "deweyLabel": "Evolution \u2014 Origin of Species"
   },
   {
     "id": "33933",
@@ -383,7 +383,7 @@
     "spineImage": "assets/img/books/spines/33933.jpg",
     "spineSource": "generated",
     "dewey": "576.83",
-    "deweyLabel": "Evolution — essays"
+    "deweyLabel": "Evolution \u2014 essays"
   },
   {
     "id": "17465709",
@@ -514,6 +514,23 @@
     "deweyLabel": "American SF"
   },
   {
+    "id": "13456414",
+    "title": "A Short Stay in Hell",
+    "author": "Steven L. Peck",
+    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751978801l/13456414._SY475_.jpg",
+    "url": "https://www.goodreads.com/book/show/13456414-a-short-stay-in-hell",
+    "rating": 5,
+    "spine": {
+      "bg": "#6a3172",
+      "edge": "#a358ae",
+      "ink": "#f5ecdc"
+    },
+    "spineSource": "pending",
+    "isbn13": "9780983748427",
+    "dewey": "813.6",
+    "deweyLabel": "American fiction"
+  },
+  {
     "id": "56268878",
     "title": "Annihilation",
     "author": "Jeff Vandermeer",
@@ -547,7 +564,24 @@
     "spineImage": "assets/img/books/spines/26150738.jpg",
     "spineSource": "generated",
     "dewey": "821.4",
-    "deweyLabel": "English poetry — Milton"
+    "deweyLabel": "English poetry \u2014 Milton"
+  },
+  {
+    "id": "156784",
+    "title": "Permutation City",
+    "author": "Greg Egan",
+    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1287341300l/156784._SY475_.jpg",
+    "url": "https://www.goodreads.com/book/show/156784.Permutation_City",
+    "rating": 5,
+    "spine": {
+      "bg": "#555620",
+      "edge": "#888942",
+      "ink": "#f5ecdc"
+    },
+    "spineSource": "pending",
+    "isbn13": "9780061054815",
+    "dewey": "823",
+    "deweyLabel": "Australian SF"
   },
   {
     "id": "54120408",
