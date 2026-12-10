@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="C and S">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="S and C">
   <rect width="64" height="64" fill="#faf8f2"/>
   <path d="M18 10c.35 4.2 1.9 7.25 4.8 10.05 2.8 2.85 5.85 4.4 10.05 4.75-4.2.35-7.25 1.9-10.05 4.8-2.85 2.8-4.4 5.85-4.75 10.05-.35-4.2-1.9-7.25-4.8-10.05C10.45 26.9 7.4 25.35 3.2 25c4.2-.35 7.25-1.9 10.05-4.8C16.1 17.4 17.65 14.35 18 10Z" fill="#8f6f28"/>
   <g font-family="Georgia, 'Times New Roman', Times, serif" font-weight="600" text-anchor="middle" dominant-baseline="central">
-    <text x="38" y="33" font-size="16" fill="#222a24">C</text>
+    <text x="38" y="33" font-size="16" fill="#222a24">S</text>
     <text x="46.5" y="33" font-size="13" fill="#8f6f28">&amp;</text>
-    <text x="55" y="33" font-size="16" fill="#222a24">S</text>
+    <text x="55" y="33" font-size="16" fill="#222a24">C</text>
   </g>
 </svg>
