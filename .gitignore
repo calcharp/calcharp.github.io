@@ -2,3 +2,6 @@
 scripts/__pycache__/
 data/goodreads_library_export.csv
 *.pyc
+
+# Local source archive; site lives in shreylebwedding/
+Caleb-Shreya-Wedding-Site.zip
