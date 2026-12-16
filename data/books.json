@@ -312,6 +312,24 @@
     "deweyLabel": "Paleontology"
   },
   {
+    "id": "3902773",
+    "title": "Your Inner Fish",
+    "author": "Neil Shubin",
+    "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1475887661l/3902773._SY475_.jpg",
+    "url": "https://www.goodreads.com/book/show/3902773",
+    "rating": 5,
+    "subtitle": "A Journey Into the 3.5-Billion-Year History of the Human Body",
+    "spine": {
+      "bg": "#775043",
+      "edge": "#b58170",
+      "ink": "#f5ecdc"
+    },
+    "isbn13": "9780307277459",
+    "spineSource": "pending",
+    "dewey": "573.2",
+    "deweyLabel": "Human evolution"
+  },
+  {
     "id": "54209",
     "title": "Ever Since Darwin",
     "author": "Stephen Jay Gould",
